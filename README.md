@@ -16,10 +16,7 @@ A modern, responsive, animated E-Commerce SPA integrated with **Google Firebase 
    - **Firebase Authentication**: Supports real Firebase user sign-in and registration with automatic local fallback mode.
    - **Firestore Cloud Database**: Automatically syncs cart items, wishlists, and placed orders to Firebase Firestore!
 
-4. **Updated Contact Info**:
-   - Developer: **Debdyuti Rej (Owner & Lead Dev)**
-   - Phone: **+91 6294 584 731**
-   - Email: **debdyutirej84@gmail.com**
+
 
 ---
 
