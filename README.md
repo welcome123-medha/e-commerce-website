@@ -1,4 +1,4 @@
-# Debdyuti Rej - Animated E-Commerce with Google Firebase & Direct Browsing
+# Medha Mondal's - Animated E-Commerce with Google Firebase & Direct Browsing
 
 A modern, responsive, animated E-Commerce SPA integrated with **Google Firebase (Auth & Firestore Database)** and direct product catalog browsing.
 
